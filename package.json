@@ -1,0 +1,22 @@
+{
+  "name": "llm-quiz-solver",
+  "version": "1.0.0",
+  "description": "LLM Analysis Quiz Project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.9",
+    "axios": "^1.13.2",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "pdf-parse": "^1.1.4",
+    "puppeteer": "^21.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
